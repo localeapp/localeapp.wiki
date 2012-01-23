@@ -10,7 +10,7 @@ There are 2 ways of creating a pluralized translation in Locale :
 
 1. Create a translation containing the string `%{count}`
 
-	"There are %{count} kittens"
+	ex: `"There are %{count} kittens"`
 
 1. Create a translation who's key ends in one of the following CLDR plural rule names : 
 
