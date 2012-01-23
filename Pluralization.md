@@ -39,7 +39,7 @@ __Example__: adding a "zero" pluralization for the "views.kittens.pagination" tr
 
   Some locales have pluralization rules that you may not be aware of.
 
-	Take the case of this French pluralization :
+  Take the case of this French pluralization :
 
 		I18n.t(:kittens, count: 1, locale: :fr)
 		=> "1 châton"
@@ -47,12 +47,12 @@ __Example__: adding a "zero" pluralization for the "views.kittens.pagination" tr
 		I18n.t(:kittens, count: 2, locale: :fr)
 		=> "2 châtons"
 
-	Everything behaves as we'd expect, however, if `:count` is 0, the result should be
+  Everything behaves as we'd expect, however, if `:count` is 0, the result should be
 
 		I18n.t(:kittens, count: 0, locale: :fr)
 		=> "0 châton"
 
-	This is because French uses the singular (`one`) form for 0. Had we not included `%{count}` in our translation and just hardcoded `1`, the result would have incorrectly been :
+  This is because French uses the singular (`one`) form for 0. Had we not included `%{count}` in our translation and just hardcoded `1`, the result would have incorrectly been :
 
 		I18n.t(:kittens, count: 0, locale: :fr)
 		=> "1 châton"
