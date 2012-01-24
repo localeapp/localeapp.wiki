@@ -65,3 +65,14 @@ __Example__: adding a "zero" pluralization for the "views.kittens.pagination" tr
 - *__DON'T__ combine pluralization keys with other keys*
 
 	Locale only recognizes pluralization keys from the CLDR (specified above) and will not let you mix CLDR plural names with other keys.
+
+
+## Adding locale specific pluralization rules to your app
+
+The [ruby-cldr](https://github.com/svenfuchs/ruby-cldr) repo is an excellent source of pluralization rules.
+
+Place your rules file in `config/locales` and in a new initializer, include the pluralization module :
+
+    I18n::Backend::Simple.include(I18n::Backend::Pluralization)
+
+   
