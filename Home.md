@@ -1,5 +1,8 @@
-Welcome to the localeapp wiki!
+## Translation UI
 
-Be sure and read our notes on [[Pluralization]]. Including the important one about reserved CLDR key names.
+- [How to handle pluralized translations?](Pluralization)
+- [Can I search for a translation by its key name?](Search-by-key-name)
 
-"Locale only recognizes pluralization keys from the CLDR and will not let you mix CLDR plural names with other keys."
+## Deployment strategies
+
+- [Can I deploy to Heroku?](Heroku)
