@@ -1,0 +1,1 @@
+The `localeapp` gem only works on Heroku's `cedar` stack (or more recent).
