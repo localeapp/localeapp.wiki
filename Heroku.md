@@ -28,7 +28,7 @@ config.polling_environments << :production
 ```
 # the number of seconds to wait between checking for new translations
 # enter `0` to check on every request
-config.polling_interval = 60
+config.poll_interval = 60
 ```
 
 ```
