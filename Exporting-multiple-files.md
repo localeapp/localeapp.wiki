@@ -1,14 +1,15 @@
-# Is it possible to export translations into multiple files?
+
+## Is it possible to export translations into multiple files?
 
 (eg: en.devise.yml, en.routes.yml, en.views.yml, etc...)
 
-## TL;DNR
+### TL;DNR
 
 No. The organization of your translations should be about how you structure your keys, **not** which files you put your translations in.
 
-## TL;DR
+### TL;DR
 
-### The problem
+#### The problem
 
 The issue of exporting translations into multiple files comes up quite frequently. Some of our competitors support this functionality because their focus is on producing translation files. Locale's focus is on improving developer productivity by not having to think about how to produce translation files.
 
@@ -18,7 +19,7 @@ So, splitting translations out in to multiple files, supposedly breaking them do
 
 It's this very desire to handle translation complexity that draws developers to Locale in the first place, and indeed, simplifying i18n and l10n for developers is our priority numero uno. We live by this mantra.
 
-### The solution
+#### The solution
 
 Once you start managing your translations with Locale, there should be no reason to ever edit your YAML files manually.
 
