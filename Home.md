@@ -8,7 +8,7 @@
 
 # How To Guides
 
-- [Deploy a Locale Application to Heroku](wiki/Deploy-a-Locale-Application-to-Heroku)
+- [Deploy a Locale-Backed Application to Heroku](wiki/Deploy-a-Locale-Backed-Application-to-Heroku)
 - [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files)
 - [Edit Rails' Built-In Copy](wiki/Edit-Rails-Built-In-Copy)
 - [Edit Copy in Third-Party Gems](wiki/Edit-Copy-in-Third-Party-Gems)
