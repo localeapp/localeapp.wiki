@@ -1,5 +1,6 @@
 - [Locale Overview](wiki/Locale-Overview)
-- [Locale Overview for Writers](wiki/Locale-Overview-for-Writers) *(in progress)*
+- [Quick Start for Writers](wiki/Quick-Start-for-Writers) *(in progress)*
+- [Quick Start for Developers](wiki/Quick-Start-for-Developers) *(in progress)*
 
 # Tutorials
 
