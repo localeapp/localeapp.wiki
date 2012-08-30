@@ -4,12 +4,12 @@ Welcome to the Locale documentation wiki. If you're not sure where to start, tak
 - [Quick Start for Writers](wiki/Quick-Start-for-Writers) *(in progress)*
 - [Quick Start for Developers](wiki/Quick-Start-for-Developers) *(in progress)*
 
-# Tutorials
+## Tutorials
 
 - [Copywriting With Locale](wiki/Copywriting-With-Locale)
 - [Translating With Locale](wiki/Translating-With-Locale) *(in progress)*
 
-# How-To Guides
+## How-To Guides
 
 - [Deploy a Locale-Backed Application to Heroku](wiki/Deploy-a-Locale-Backed-Application-to-Heroku)
 - [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files) *(in progress)*
