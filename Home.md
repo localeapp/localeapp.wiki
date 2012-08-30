@@ -15,9 +15,9 @@ Welcome to the Locale documentation wiki. If you're not sure where to start, tak
 - [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files) *(in progress)*
 - [Edit Rails' Built-In Copy](wiki/Edit-Rails'-Built-In-Copy) *(in progress)*
 - [Edit Copy in Third-Party Gems](wiki/Edit-Copy-in-Third-Party-Gems) *(in progress)*
-- [Add Translators to a Project](wiki/Add-Translators-to-a-Project) *(in progress)*
+- [Add Translators to a Project](wiki/Add-Translators-to-a-Project)
 - [Add Locales to a Project](wiki/Add-Locales-to-a-Project) *(in progress)*
-- [Add Developers to a Project](wiki/Add-Developers-to-a-Project) *(in progress)*
+- [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
 - [Update Translations on a Staging Server](wiki/Update-Translations-on-a-Staging-Server) *(in progress)*
 - [Search Translations by Key Name](Search-Translations-by-Key-Name) *(in progress)*
 - [Change Personal Details](wiki/Change-Personal-Details) *(in progress)*
