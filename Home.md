@@ -7,7 +7,7 @@
 - [Copywriting With Locale](wiki/Copywriting-With-Locale)
 - [Translating With Locale](wiki/Translating-With-Locale) *(in progress)*
 
-# How To Guides
+# How-To Guides
 
 - [Deploy a Locale-Backed Application to Heroku](wiki/Deploy-a-Locale-Backed-Application-to-Heroku)
 - [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files) *(in progress)*
