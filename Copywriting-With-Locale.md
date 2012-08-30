@@ -1,8 +1,16 @@
-Locale is a powerful copywriting tool. In this tutorial, we're going to build a simple [Ruby on Rails](http://rubyonrails.org) project, and connect it to localeapp.com. If you've already mastered the basic setup, fast-forward to our next tutorial [Translating With Locale]().
+Locale is a powerful copywriting tool. In this tutorial, we're going to build a simple [Ruby on Rails](http://rubyonrails.org) project, and connect it to [localeapp.com](http://localeapp.com) by following the steps below. If you've already mastered the basic setup, fast-forward to our next tutorial [Translating With Locale]().
+
+- Create a Locale Account
+- Create a Locale Project
+- Create a Ruby on Rails Application
+- Install the Locale Gem
+- Create a View
+- Create Two *Copy Keys*
+- Add the Copy
 
 # Create a Locale Account
 
-First, you'll need a Locale account. Visit `localeapp.com` in your browser, and choose *sign up* from the menu.
+First, you'll need a Locale account. Visit [localeapp.com](http://localeapp.com) in your browser, and choose *sign up* from the menu.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/1.jpg)
 
@@ -64,7 +72,7 @@ Now initialize your Locale project using the command:
 
     bundle exec localeapp install <YOUR_API_KEY>
 
-The Api Key is the long string of characters shown in the project instructions. In fact, the instructions contain the whole command, so you can simply copy and paste it.
+The API Key is the long string of characters shown in the project instructions. In fact, the instructions contain the whole command, so you can simply copy and paste it.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/13.jpg)
 
@@ -86,7 +94,7 @@ When the files have been create, open a new terminal tab and start the Rails ser
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/16.jpg)
 
-When the server has had a few seconds to start, visit `http://localhost:3000/homepage/index` in your browser, and you should see the new page with its placeholder text.
+When the server has had a few seconds to start, visit [localhost:3000/homepage/index](http://localhost:3000/homepage/index) in your browser, and you should see the new page with its placeholder text.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/17.jpg)
 
@@ -113,7 +121,7 @@ Now reload the page in your browser. The keys themselves are shown, as well as t
 
 # Add the Copy
 
-Go back to your projects page on `localeapp.com`. You should see the *Locale Test Site* project listed - press the title to view it.
+Go back to your projects page on [localeapp.com](http://localeapp.com). You should see the *Locale Test Site* project listed - press the title to view it.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/22.jpg)
 
@@ -137,7 +145,7 @@ Simply reload the page in your browser again, and you should see the updated cop
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/27.jpg)
 
-That's all there is to it! You've built your first Rails application with Locale, and added some text. It's a simple example, but the real power of Locale is that many copywriters can be added to work on the project, and all be writing copy in different languages.
+That's all there is to it! You've built your first Rails application with Locale, and added some text. It's a simple example, but the real power of Locale is that many copywriters can be [added to work on the project](Add-a-Translator-to-a-Project), and all be writing copy in different languages.
 
 ---
 
