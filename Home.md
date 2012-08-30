@@ -32,3 +32,9 @@
 - [YAML File Creation](wiki/YAML-File-Creation)
 - [Proxy Servers](wiki/Proxy-Servers)
 - [SSL Certificate Verification](wiki/SSL-Certificate-Verification)
+
+---
+
+Support & Feedback
+
+If you have a problem that isn't answered here, or a suggestion for us, drop the team a line on <support@localeapp.com>
