@@ -1,4 +1,4 @@
-Locale is a powerful copywriting tool. In this tutorial, we're going to build a simple [Ruby on Rails](http://rubyonrails.org) project, and connect it to [localeapp.com](http://localeapp.com) by following the steps below. If you've already mastered the basic setup, fast-forward to our next tutorial [Translating With Locale]().
+Locale is a powerful copywriting tool. In this tutorial, we're going to build a simple [Ruby on Rails](http://rubyonrails.org) project, and connect it to [localeapp.com](http://localeapp.com) by following the steps below. If you've already mastered the basic setup, fast-forward to our next tutorial [Translating With Locale](Translating-With-Locale).
 
 - Create a Locale Account
 - Create a Locale Project
@@ -145,7 +145,7 @@ Simply reload the page in your browser again, and you should see the updated cop
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/27.jpg)
 
-That's all there is to it! You've built your first Rails application with Locale, and added some text. It's a simple example, but the real power of Locale is that many copywriters can be [added to work on the project](Add-a-Translator-to-a-Project), and all be writing copy in different languages.
+That's all there is to it! You've built your first Rails application with Locale, and added some text. It's a simple example, but the real power of Locale is that many copywriters can be [added to work on the project](Add-a-Translator-to-a-Project), and all be writing copy [in different languages](Add-a-New-Locale-to-a-Project).
 
 ---
 
