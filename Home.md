@@ -29,6 +29,6 @@
 
 # Technical Notes
 
-[YAML File Creation](wiki/YAML-File-Creation)
-[Proxy Servers](wiki/Proxy-Servers)
-[SSL Certificate Verification](wiki/SSL-Certificate-Verification)
+- [YAML File Creation](wiki/YAML-File-Creation)
+- [Proxy Servers](wiki/Proxy-Servers)
+- [SSL Certificate Verification](wiki/SSL-Certificate-Verification)
