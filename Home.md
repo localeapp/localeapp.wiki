@@ -22,7 +22,7 @@
 - [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub) *(in progress)*
 - [Change Users' Photos](wiki/Change-Users'-Photos) *(in progress)*
 - [Manage a Public Project](wiki/Manage-a-Public-Project) *(in progress)*
-- [Contribute to a Public Project](wiki/Contribute-to-a-Public-Project) *(in progress)*
+- [Contribute to Public Projects](wiki/Contribute-to-Public-Projects) *(in progress)*
 - [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
 - [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem)
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
