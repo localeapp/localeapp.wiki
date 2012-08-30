@@ -1,1 +1,1 @@
-Stay tuned - article in progress.
+You can invite other developers via localeapp.com. Developers have access to all the content and all the locales.
