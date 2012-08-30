@@ -15,6 +15,7 @@
 - [Add Translators to a Project](wiki/Add-Translators-to-a-Project)
 - [Add a New Locale to a Project](wiki/Add-a-New-Locale-to-a-Project)
 - [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
+- [Search Translations by Key Name](Search-Translations-by-Key-Name)
 - [Change Personal Details](wiki/Change-Personal-Details)
 - [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub)
 - [Change a User's Photo](wiki/Change-a-User's-Photo)
