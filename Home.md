@@ -9,21 +9,21 @@
 # How To Guides
 
 - [Deploy a Locale-Backed Application to Heroku](wiki/Deploy-a-Locale-Backed-Application-to-Heroku)
-- [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files)
-- [Edit Rails' Built-In Copy](wiki/Edit-Rails'-Built-In-Copy)
-- [Edit Copy in Third-Party Gems](wiki/Edit-Copy-in-Third-Party-Gems)
-- [Add Translators to a Project](wiki/Add-Translators-to-a-Project)
-- [Add a New Locale to a Project](wiki/Add-a-New-Locale-to-a-Project)
-- [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
-- [Update Translations on a Staging Server](wiki/Update-Translations-on-a-Staging-Server)
-- [Search Translations by Key Name](Search-Translations-by-Key-Name)
-- [Change Personal Details](wiki/Change-Personal-Details)
-- [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub)
-- [Change a User's Photo](wiki/Change-a-User's-Photo)
-- [Manage a Public Project](wiki/Manage-a-Public-Project)
-- [Contribute to a Public Project](wiki/Contribute-to-a-Public-Project)
-- [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
-- [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem)
+- [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files) *(in progress)*
+- [Edit Rails' Built-In Copy](wiki/Edit-Rails'-Built-In-Copy) *(in progress)*
+- [Edit Copy in Third-Party Gems](wiki/Edit-Copy-in-Third-Party-Gems) *(in progress)*
+- [Add Translators to a Project](wiki/Add-Translators-to-a-Project) *(in progress)*
+- [Add Locales to a Project](wiki/Add-Locales-to-a-Project)
+- [Add Developers to a Project](wiki/Add-Developers-to-a-Project) *(in progress)*
+- [Update Translations on a Staging Server](wiki/Update-Translations-on-a-Staging-Server) *(in progress)*
+- [Search Translations by Key Name](Search-Translations-by-Key-Name) *(in progress)*
+- [Change Personal Details](wiki/Change-Personal-Details) *(in progress)*
+- [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub) *(in progress)*
+- [Change a User's Photo](wiki/Change-a-User's-Photo) *(in progress)*
+- [Manage a Public Project](wiki/Manage-a-Public-Project) *(in progress)*
+- [Contribute to a Public Project](wiki/Contribute-to-a-Public-Project) *(in progress)*
+- [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once) *(in progress)*
+- [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem) *(in progress)*
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
 
