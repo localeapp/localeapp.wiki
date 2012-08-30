@@ -24,7 +24,3 @@
 - [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem)
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
-
----
-
-- [How to handle pluralized translations?](wiki/Pluralization€)
