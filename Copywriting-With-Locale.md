@@ -121,7 +121,7 @@ Now reload the page in your browser. The keys themselves are shown, as well as t
 
 # Add the Copy
 
-Go back to your projects page on [localeapp.com](http://localeapp.com). You should see the *Locale Test Site* project listed - press the title to view it.
+Go back to your projects page on [localeapp.com/projects](http://localeapp.com/projects). You should see the *Locale Test Site* project listed - press the title to view it.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/22.jpg)
 
