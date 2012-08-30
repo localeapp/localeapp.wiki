@@ -1,7 +1,5 @@
 In a staging setup, you configure the server to *not* poll every request and instead run localeapp in daemon mode to fetch updated translations. This is useful when you have more than one listener and don't want them to race to update the translations.
 
-# Disabling polling
-
 Edit config/initializers/localeapp.rb to include:
 
     config.polling_environments = []
