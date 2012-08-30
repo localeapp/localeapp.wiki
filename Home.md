@@ -20,7 +20,7 @@
 - [Search Translations by Key Name](Search-Translations-by-Key-Name) *(in progress)*
 - [Change Personal Details](wiki/Change-Personal-Details) *(in progress)*
 - [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub) *(in progress)*
-- [Change a User's Photo](wiki/Change-a-User's-Photo) *(in progress)*
+- [Change Users' Photos](wiki/Change-Users'-Photos) *(in progress)*
 - [Manage a Public Project](wiki/Manage-a-Public-Project) *(in progress)*
 - [Contribute to a Public Project](wiki/Contribute-to-a-Public-Project) *(in progress)*
 - [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
