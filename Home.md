@@ -10,7 +10,7 @@
 
 - [Deploy a Locale-Backed Application to Heroku](wiki/Deploy-a-Locale-Backed-Application-to-Heroku)
 - [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files)
-- [Edit Rails' Built-In Copy](wiki/Edit-Rails-Built-In-Copy)
+- [Edit Rails' Built-In Copy](wiki/Edit-Rails'-Built-In-Copy)
 - [Edit Copy in Third-Party Gems](wiki/Edit-Copy-in-Third-Party-Gems)
 - [Add a Translator to a Project](wiki/Add-a-Translator-to-a-Project)
 - [Add a New Locale to a Project](wiki/Add-a-New-Locale-to-a-Project)
