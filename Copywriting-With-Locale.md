@@ -14,7 +14,7 @@ First, you'll need a Locale account. Visit [localeapp.com](http://localeapp.com)
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/1.jpg)
 
-You can enter your details here, or sign in using [Github](http://github.com) if you prefer.
+You can enter your details here, or sign in using [GitHub](http://github.com) if you prefer.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/2.jpg)
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/3.jpg)
