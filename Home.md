@@ -28,4 +28,3 @@
 ---
 
 - [How to handle pluralized translations?](wiki/Pluralization€)
-- [Can I deploy to Heroku?](wiki/Heroku)
