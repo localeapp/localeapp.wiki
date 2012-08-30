@@ -1,8 +1,8 @@
 Welcome to the Locale documentation wiki. If you're not sure where to start, take a look at our overview.
 
 - [Locale Overview](wiki/Locale-Overview)
+- [Quick Start for Developers](wiki/Quick-Start-for-Developers)
 - [Quick Start for Writers](wiki/Quick-Start-for-Writers) *(in progress)*
-- [Quick Start for Developers](wiki/Quick-Start-for-Developers) *(in progress)*
 
 # Tutorials
 
