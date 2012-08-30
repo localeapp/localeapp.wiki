@@ -1,12 +1,10 @@
 # Locale Overview
 
-Locale is a service that makes it easy for translators and copywriters to change the text in ruby applications.
-
-[localeapp.com](http://localeapp.com) is an easy-to-use editor for the YAML translation files inside your applications. Writers simply log on, update text in one of your supported languages, and the changes are reflected on your site.
+Locale is a service that makes it easy for translators and copywriters to change the text in ruby applications. [Localeapp.com](http://localeapp.com) is an easy-to-use editor for the YAML translation files inside your applications. Writers simply log on, update text in one of your supported languages, and the changes are reflected on your site.
 
 ![Overview](https://s3.amazonaws.com/Locale-Documentation/overview/overview.jpg)
 
-Locale has an easy-to-use editing interface, and makes life much easier for copywriters, translators and developers alike.
+Locale has an easy-to-use editing interface, and makes life easier for copywriters, translators and developers alike.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/overview/1.jpg)
 
