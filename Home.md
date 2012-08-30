@@ -31,6 +31,7 @@ Welcome to the Locale documentation wiki. If you're not sure where to start, tak
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
 - [Import Existing Translations](wiki/Import-Existing-Translations)
 - [Create Translations](wiki/Create-Translations)
+- [Configuring the Locale Ruby Gem](wiki/Configuring-the-Locale-Ruby-Gem)
 
 # Technical Notes
 
