@@ -1,29 +1,29 @@
-- [Locale Overview](Locale-Overview)
-- [Locale Overview for Writers](Locale-Overview-for-Writers)
+- [Locale Overview](wiki/Locale-Overview)
+- [Locale Overview for Writers](wiki/Locale-Overview-for-Writers)
 
 # Tutorials
 
-- [Copywriting With Locale](Copywriting-With-Locale)
-- [Translating With Locale](Translating-With-Locale)
+- [Copywriting With Locale](wiki/Copywriting-With-Locale)
+- [Translating With Locale](wiki/Translating-With-Locale)
 
 # How To Guides
 
-- [Deploy a Locale Application to Heroku](Deploy-a-Locale-Application-to-Heroku)
-- [Import & Export Translations Files](Import-&-Export-Translations-Files)
-- [Edit Rails' Built-In Copy](Edit-Rails-Built-In-Copy)
-- [Edit Copy in Third-Party Gems](Edit-Copy-in-Third-Party-Gems)
-- [Add a Translator to a Project](Add-a-Translator-to-a-Project)
-- [Add a New Locale to a Project](Add-a-New-Locale-to-a-Project)
-- [Add Developers to a Project](Add-Developers-to-a-Project)
-- [Change Personal Details](Change-Personal-Details)
-- [Link a Locale Account With GitHub](Link-a-Locale-Account-With-GitHub)
-- [Change a User's Photo](Change-a-Users-Photo)
-- [Manage a Public Project](Manage-a-Public-Project)
-- [Contribute to a Public Project](Contribute-to-a-Public-Project)
-- [Send Missing Translations All At Once](Send-Missing-Translations-All-At-Once)
-- [Installing the Locale Ruby Gem](Installing-the-Locale-Ruby-Gem)
-- [Export Translations to Multiple Files](Export-Translations-to-Multiple-Files)
-- [Create Pluralised Translations](Create-Pluralised-Translations)
+- [Deploy a Locale Application to Heroku](wiki/Deploy-a-Locale-Application-to-Heroku)
+- [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files)
+- [Edit Rails' Built-In Copy](wiki/Edit-Rails-Built-In-Copy)
+- [Edit Copy in Third-Party Gems](wiki/Edit-Copy-in-Third-Party-Gems)
+- [Add a Translator to a Project](wiki/Add-a-Translator-to-a-Project)
+- [Add a New Locale to a Project](wiki/Add-a-New-Locale-to-a-Project)
+- [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
+- [Change Personal Details](wiki/Change-Personal-Details)
+- [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub)
+- [Change a User's Photo](wiki/Change-a-Users-Photo)
+- [Manage a Public Project](wiki/Manage-a-Public-Project)
+- [Contribute to a Public Project](wiki/Contribute-to-a-Public-Project)
+- [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
+- [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem)
+- [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
+- [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
 
 ---
 
