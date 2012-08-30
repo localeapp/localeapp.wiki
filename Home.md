@@ -35,6 +35,4 @@
 
 ---
 
-Support & Feedback
-
 If you have a problem that isn't answered here, or a suggestion for us, drop the team a line on <support@localeapp.com>
