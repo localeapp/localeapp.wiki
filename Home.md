@@ -23,7 +23,7 @@
 - [Change a User's Photo](wiki/Change-a-User's-Photo) *(in progress)*
 - [Manage a Public Project](wiki/Manage-a-Public-Project) *(in progress)*
 - [Contribute to a Public Project](wiki/Contribute-to-a-Public-Project) *(in progress)*
-- [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once) *(in progress)*
+- [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
 - [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem)
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
