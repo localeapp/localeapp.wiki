@@ -1,10 +1,10 @@
 - [Locale Overview](wiki/Locale-Overview)
-- [Locale Overview for Writers](wiki/Locale-Overview-for-Writers)
+- [Locale Overview for Writers](wiki/Locale-Overview-for-Writers) *(in progress)*
 
 # Tutorials
 
 - [Copywriting With Locale](wiki/Copywriting-With-Locale)
-- [Translating With Locale](wiki/Translating-With-Locale)
+- [Translating With Locale](wiki/Translating-With-Locale) *(in progress)*
 
 # How To Guides
 
