@@ -26,3 +26,9 @@
 - [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem)
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
+
+# Technical Notes
+
+[YAML File Creation](wiki/YAML-File-Creation)
+[Proxy Servers](wiki/Proxy-Servers)
+[SSL Certificate Verification](wiki/SSL-Certificate-Verification)
