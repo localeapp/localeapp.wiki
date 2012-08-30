@@ -6,7 +6,7 @@ Locale is a service that makes it easy for translators and copywriters to change
 
 Locale has an easy-to-use editing interface, and makes life easier for copywriters, translators and developers alike.
 
-![](https://s3.amazonaws.com/Locale-Documentation/overview/1.jpg)
+![Editing Interface](https://s3.amazonaws.com/Locale-Documentation/overview/1.jpg)
 
 ## Writers & Developers
 
