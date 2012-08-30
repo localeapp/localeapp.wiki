@@ -1,4 +1,4 @@
-Welcome to the Locale documentation wiki. If you're not sure where to start, take a look at our overview.
+Welcome to the Locale documentation wiki. If you have a specific problem, see if there's a guide in the how-to section. For a step-by-step introduction, try a tutorial. And if you're not sure where to start, take a look at our overview.
 
 - [Locale Overview](wiki/Locale-Overview)
 - [Quick Start for Developers](wiki/Quick-Start-for-Developers)
