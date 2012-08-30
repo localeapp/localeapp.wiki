@@ -32,6 +32,7 @@ Welcome to the Locale documentation wiki. If you're not sure where to start, tak
 - [Import Existing Translations](wiki/Import-Existing-Translations)
 - [Create Translations](wiki/Create-Translations)
 - [Configuring the Locale Ruby Gem](wiki/Configuring-the-Locale-Ruby-Gem)
+- [Change Ruby on Rails' Default Translations](wiki/Change-Ruby-on-Rails'-Default-Translations)
 
 # Technical Notes
 
