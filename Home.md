@@ -30,6 +30,7 @@ Welcome to the Locale documentation wiki. If you're not sure where to start, tak
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
 - [Import Existing Translations](wiki/Import-Existing-Translations)
+- [Create Translations](wiki/Create-Translations)
 
 # Technical Notes
 
