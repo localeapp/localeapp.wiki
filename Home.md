@@ -1,4 +1,4 @@
-Welcome to the Locale documentation wiki. If you're not sure where to start, -- take a look at our overview.
+Welcome to the Locale documentation wiki. If you're not sure where to start, take a look at our overview.
 
 - [Locale Overview](wiki/Locale-Overview)
 - [Quick Start for Writers](wiki/Quick-Start-for-Writers) *(in progress)*
