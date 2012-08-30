@@ -29,4 +29,3 @@
 
 - [How to handle pluralized translations?](wiki/Pluralization€)
 - [Can I deploy to Heroku?](wiki/Heroku)
-- [Can I split translations into multiple files?](wiki/Exporting-multiple-files)
