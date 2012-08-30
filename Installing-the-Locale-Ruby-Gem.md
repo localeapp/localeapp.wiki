@@ -1,3 +1,5 @@
+The Locale Ruby Gem can be installed in Ruby on Rails 3 and 2.3 applications, as well as for standalone Ruby apps.
+
 # Rails 3
 
 Add the localeapp gem to your `Gemfile` and install it:
