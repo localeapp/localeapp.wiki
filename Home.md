@@ -17,7 +17,7 @@
 - [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
 - [Change Personal Details](wiki/Change-Personal-Details)
 - [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub)
-- [Change a User's Photo](wiki/Change-a-Users-Photo)
+- [Change a User's Photo](wiki/Change-a-User's-Photo)
 - [Manage a Public Project](wiki/Manage-a-Public-Project)
 - [Contribute to a Public Project](wiki/Contribute-to-a-Public-Project)
 - [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
