@@ -1,0 +1,1 @@
+You can invite translators via localeapp.com. Translators are restricted to editing only the locales you give them access to.
