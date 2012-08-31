@@ -145,7 +145,7 @@ Simply reload the page in your browser again, and you should see the updated cop
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/27.jpg)
 
-That's all there is to it! You've built your first Rails application with Locale, and added some text. It's a simple example, but the real power of Locale is that many copywriters can be [added to work on the project](Add-Translators-to-a-Project), and all be writing copy [in different languages](Add-Locales-to-a-Project).
+That's all there is to it! You've built your first Rails application with Locale, and added some text. It's a simple example, but the real power of Locale is that many copywriters can be [added to work on the project](Add-Translators-to-Projects), and all be writing copy [in different languages](Add-Locales-to-Projects).
 
 ---
 
