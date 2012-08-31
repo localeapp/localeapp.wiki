@@ -25,7 +25,7 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 - [Manage a Public Project](wiki/Manage-a-Public-Project) *(in progress)*
 - [Contribute to Public Projects](wiki/Contribute-to-Public-Projects) *(in progress)*
 - [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
-- [Installing the Locale Ruby Gem](wiki/Installing-the-Locale-Ruby-Gem)
+- [Install the Locale Ruby Gem](wiki/Install-the-Locale-Ruby-Gem)
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
 - [Import Existing Translations](wiki/Import-Existing-Translations)
