@@ -1,4 +1,4 @@
-The Locale Ruby Gem can be installed in Ruby on Rails 3 and 2.3 applications, as well as for standalone Ruby apps.
+The Locale Ruby Gem can be installed on Ruby on Rails 3 and 2.3 applications, as well as standalone applications.
 
 # Ruby on Rails 3
 
