@@ -8,13 +8,13 @@ Locale has an easy-to-use editing interface, and makes life easier for copywrite
 
 ![Editing Interface](https://s3.amazonaws.com/Locale-Documentation/overview/1.jpg)
 
-## Writers & Developers
+# Writers & Developers
 
 A Locale project represents a Ruby application, and multiple writers and developers can be assigned to it. It's the ideal buffer between the two groups - writers don't have to deal with obscure file formats and confusing filesystems, and developers don't have to manually check files submitted by non-devs (or even worse, pile through Word documents and constantly recompile the translations files manually).
 
 Even for applications with only one language, Locale streamlines the copywriting process and enables writers and developers to stick to what they're good at.
 
-## Synchronising Copy
+# Synchronising Copy
 
 Locale works by synchronising the YAML translation files between your application and the localeapp.com editor. While you can import/export these files manually if you like, we provide a Ruby Gem to do all the hard work.
 
