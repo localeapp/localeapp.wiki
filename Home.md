@@ -13,8 +13,7 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 
 - [Deploy a Locale-Backed Application to Heroku](wiki/Deploy-a-Locale-Backed-Application-to-Heroku)
 - [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files) *(in progress)*
-- [Edit Rails' Built-In Copy](wiki/Edit-Rails'-Built-In-Copy) *(in progress)*
-- [Edit Copy in Third-Party Gems](wiki/Edit-Copy-in-Third-Party-Gems) *(in progress)*
+- [Edit Translations in Third-Party Gems](wiki/Edit-Translations-in-Third-Party-Gems) *(in progress)*
 - [Add Translators to a Project](wiki/Add-Translators-to-a-Project)
 - [Add Locales to a Project](wiki/Add-Locales-to-a-Project)
 - [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
