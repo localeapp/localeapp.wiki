@@ -1,1 +1,5 @@
-Since ruby 1.9.3-p0 Psych has been the default YAML engine in Ruby. Psych is based on libyaml and fixes a number of issues with the previous YAML library, Syck. localeapp.com uses 1.9.3 and Psych for all its YAML processing. The localeapp gem will use Psych if it is available but falls back to the ya2yaml library if not. ya2yaml supports UTF-8 (which Syck doesn't handle very well) but it does write YAML differently to Psych so you will notice differences between exporting directly from localeapp.com and doing localeapp pull on the command line unless you're using 1.9.3+ or have installed Psych as a gem.
+In version 1.9.3, Ruby's *Syck* engine for parsing YAML files was replaced with a new one called *Psych*. *Psych* is based on the C library [*libyaml*](http://pyyaml.org/wiki/LibYAML), and fixes a number of issues with its predecessor.
+
+On [localeapp.com](http://localeapp.com) we're using Ruby 1.9.3 and *Psych* to generate YAML translation files. If you're running Ruby 1.9.3 or later, or have installed *Psych* manually, your local YAML files will look identical whether you export them using the web interface or running `localeapp pull` from the terminal.
+
+If not, the Locale Gem will first fall back to the [*ya2yaml*](http://rubyforge.org/projects/ya2yaml/) library, and the files will look slightly different.
