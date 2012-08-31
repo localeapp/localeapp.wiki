@@ -19,7 +19,7 @@ The Gem
 Projects
 
 - [Add Translators to Projects](wiki/Add-Translators-to-Projects)
-- [Add Locales to a Project](wiki/Add-Locales-to-a-Project)
+- [Add Locales to Projects](wiki/Add-Locales-to-Projects)
 - [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
 - [Create Public Projects](wiki/Create-Public-Projects)
 - [Contribute to Public Projects](wiki/Contribute-to-Public-Projects) *(in progress)*
