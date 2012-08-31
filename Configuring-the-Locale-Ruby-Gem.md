@@ -24,7 +24,7 @@ If you have a custom name for your development environment, or want to send miss
 
 # Reloading Environments
 
-Rails' development environment also reloads translations from [localeapp.com](http://localeapp.com) by default on every request - similarly to how reloads the code for your controllers and models every time. If you don't want this, simply add the following config key and assign it an empty array.
+Rails' development environment also reloads translations from [localeapp.com](http://localeapp.com) by default on every request - similarly to it how reloads the code for your controllers and models every time. If you don't want this, simply add the following config key and assign it an empty array.
 
     config.reloading_environments = []
 
