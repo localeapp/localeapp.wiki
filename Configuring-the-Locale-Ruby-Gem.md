@@ -1,16 +1,4 @@
-When the Locale Ruby Gem is installed in a Ruby on Rails project, the file `config/initializers/localeapp.rb` is created. By default, it just stores the application's Locale API Key, but other options can be specified here too. A typical Locale config might look like this:
-
-    require 'localeapp/rails'
-
-    Localeapp.configure do |config|
-
-      config.api_key = '3HO2xUorlN94OqZ0jLBeBzcCJaedhsffnk0LQre7V7WX8zTzjX'
-
-      config.sending_environments = [:development]
-      config.reloading_environments = [:development, :staging]
-      config.proxy = "http://my.proxy.com:888"
-
-    end
+When the Locale Ruby Gem is installed in a Ruby on Rails project, the file `config/initializers/localeapp.rb` is created. By default, it just stores the application's Locale API Key, but other options can be specified here too.
 
 # Sending Environments
 
@@ -28,7 +16,7 @@ Rails' development environment also reloads translations from [localeapp.com](ht
 
     config.reloading_environments = []
 
-You could specify that your staging environment reloads translations on every hit, but this is not optimal. Locale has a much better [solution for staging and production servers](Update-Translations-on-a-Staging-Server) already built in.
+You could specify that your staging environment reloads translations on every hit, but this is very inefficient. Locale has a much better [solution for staging and production servers](Update-Translations-on-a-Staging-Server) already built in.
 
     config.reloading_environments = [:staging] # Not recommended
     config.reloading_environments = [:production] # Definite no-no!
