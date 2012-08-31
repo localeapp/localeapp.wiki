@@ -30,7 +30,7 @@ Create a new project on [localeapp.com](http://localeapp.com), and you'll be pre
 
 That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [configuration options](localeapp/wiki/Configuring-the-Locale-Ruby-Gem).
 
-# Non-Rails Projects
+# Standalone Ruby Projects
 
 Install the gem on your system:
 
