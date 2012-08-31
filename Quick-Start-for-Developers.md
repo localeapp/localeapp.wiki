@@ -1,6 +1,6 @@
 [Locale](Locale-Overview) enables writers to edit the copy in your Ruby on Rails application. This gem bridges your app with the service at [localeapp.com](http://localeapp.com), so that translations are automatically kept in sync. It sends new translation keys to the service to be written, and retrieves translations back to the development environment whenever they're filled in.
 
-## Installation
+# Installation
 
 Add the Locale Gem to your Ruby on Rails 3 `Gemfile` and install it:
 
@@ -13,7 +13,7 @@ Create a new project on [localeapp.com](http://localeapp.com), and you'll be pre
 
 That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [configuration options](Configuring-the-Locale-Ruby-Gem). You can also install the gem with [Ruby on Rails 2 and pure Ruby applications](Installing-the-Locale-Ruby-Gem).
 
-## Next Steps
+# Next Steps
 
 Your Ruby on Rails application is now set up to synchronise translations with [localeapp.com](http://localeapp.com). Next, you might want to:
 
