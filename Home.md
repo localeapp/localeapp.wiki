@@ -31,13 +31,12 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
 - [Import Existing Translations](wiki/Import-Existing-Translations)
 - [Create Translations](wiki/Create-Translations)
-- [Configuring the Locale Ruby Gem](wiki/Configuring-the-Locale-Ruby-Gem)
+- [Configure the Locale Ruby Gem](wiki/Configure-the-Locale-Ruby-Gem)
 - [Change Ruby on Rails' Default Translations](wiki/Change-Ruby-on-Rails'-Default-Translations)
 
 # Technical Notes
 
 - [YAML File Creation](wiki/YAML-File-Creation)
-- [Proxy Servers](wiki/Proxy-Servers)
 - [SSL Certificate Verification](wiki/SSL-Certificate-Verification)
 
 ---
