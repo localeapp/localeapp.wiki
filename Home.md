@@ -21,7 +21,7 @@ Projects
 - [Add Translators to a Project](wiki/Add-Translators-to-a-Project)
 - [Add Locales to a Project](wiki/Add-Locales-to-a-Project)
 - [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
-- [Manage a Public Project](wiki/Manage-a-Public-Project) *(in progress)*
+- [Create Public Projects](wiki/Create-Public-Projects)
 - [Contribute to Public Projects](wiki/Contribute-to-Public-Projects) *(in progress)*
 
 Translations
