@@ -10,7 +10,7 @@ Then, create a new public project on [localeapp.com](http://localeapp.com), and 
 
     localeapp install --github <YOUR_API_KEY>
 
-This will create a skeleton project that you can push to GitHub. If the translations are for a Ruby gem project, the name format `<your_gem>-i18n` is reccommended.
+This will create a skeleton project that you can push to GitHub. If the translations are for a Ruby gem project, the name format `<your_gem>-i18n` is recommended.
 
 The skeleton contains:
 
