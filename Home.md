@@ -20,7 +20,7 @@ Projects
 
 - [Add Translators to Projects](wiki/Add-Translators-to-Projects)
 - [Add Locales to Projects](wiki/Add-Locales-to-Projects)
-- [Add Developers to a Project](wiki/Add-Developers-to-a-Project)
+- [Add Developers to Projects](wiki/Add-Developers-to-Projects)
 - [Create Public Projects](wiki/Create-Public-Projects)
 - [Contribute to Public Projects](wiki/Contribute-to-Public-Projects) *(in progress)*
 
