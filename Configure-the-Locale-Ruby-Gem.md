@@ -8,7 +8,7 @@ By default, your Ruby on Rails application will only send newly created translat
 
 If you have a custom name for your development environment, or want to send missing keys from another environment, just add it to the array:
 
-    config.sending_environments = [:test, :staging] # Send missing keys in test and staging
+    config.sending_environments = [:test, :chimpanzee] # Send missing keys in test and chimpanzee environments
 
 # Reloading Environments
 
