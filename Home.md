@@ -11,12 +11,12 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 
 # How-To Guides
 
-## The Gem
+**The Gem**
 
 - [Install the Locale Ruby Gem](wiki/Install-the-Locale-Ruby-Gem)
 - [Configure the Locale Ruby Gem](wiki/Configure-the-Locale-Ruby-Gem)
 
-## Projects
+**Projects**
 
 - [Add Translators to a Project](wiki/Add-Translators-to-a-Project)
 - [Add Locales to a Project](wiki/Add-Locales-to-a-Project)
@@ -24,7 +24,7 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 - [Manage a Public Project](wiki/Manage-a-Public-Project) *(in progress)*
 - [Contribute to Public Projects](wiki/Contribute-to-Public-Projects) *(in progress)*
 
-## Translations
+**Translations**
 
 - [Create Translations](wiki/Create-Translations)
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
@@ -37,12 +37,12 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 
 - [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
 
-## Deployment
+**Deployment**
 
 - [Deploy a Locale-Backed Application to Heroku](wiki/Deploy-a-Locale-Backed-Application-to-Heroku) *(in progress)*
 - [Update Translations on a Staging Server](wiki/Update-Translations-on-a-Staging-Server)
 
-## Your Account
+**Your Account**
 
 - [Change Personal Details](wiki/Change-Personal-Details) *(in progress)*
 - [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub) *(in progress)*
