@@ -1,1 +1,1 @@
-Locale will automatically add the standard rails translations when a project is created. If for some reason you don't want these, you can remove them using in the project libraries area on localeapp.com. The translations can be edited just the same as your own.
+Locale automatically adds the standard Ruby on Rails translations when a project is created, and they can be edited in the same way as custom ones. If you don't want to touch Rails' built in copy, you can remove it using in the *project libraries* feature in the Locale web interface.
