@@ -10,16 +10,16 @@ If you have a custom name for your development environment, or want to send miss
 
     config.sending_environments = [:test, :chimpanzee] # Send missing keys in test and chimpanzee environments
 
-# Reloading Environments
+# Polling Environments
 
-Rails' development environment also reloads translations from [localeapp.com](http://localeapp.com) by default on every request - similarly to it how reloads the code for your controllers and models every time. If you don't want this, simply add the following config key and assign it an empty array.
+Rails' development environment also polls for translations from [localeapp.com](http://localeapp.com) by default on every request. If you don't want this, simply add the following config key and assign it an empty array.
 
-    config.reloading_environments = []
+    config.polling_environments = []
 
 You could specify that your staging environment reloads translations on every hit, but this is very inefficient. Locale has a much better [solution for staging and production servers](Update-Translations-on-a-Staging-Server) already built in.
 
-    config.reloading_environments = [:staging] # Not recommended
-    config.reloading_environments = [:production] # Definite no-no!
+    config.polling_environments = [:staging] # Not recommended
+    config.polling_environments = [:production] # Definite no-no!
 
 # Proxy Servers
 
