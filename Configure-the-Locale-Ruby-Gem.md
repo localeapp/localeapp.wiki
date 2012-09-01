@@ -16,7 +16,7 @@ Rails' development environment also polls for translations from [localeapp.com](
 
     config.polling_environments = []
 
-You could specify that your staging environment reloads translations on every hit, but this is very inefficient. Locale has a much better [solution for staging and production servers](Update-Translations-on-a-Staging-Server) already built in.
+You could specify that your staging environment polls for translations on every hit, but this is very inefficient. Locale has a much better [solution for staging and production servers](Update-Translations-on-a-Staging-Server) already built in.
 
     config.polling_environments = [:staging] # Not recommended
     config.polling_environments = [:production] # Definite no-no!
