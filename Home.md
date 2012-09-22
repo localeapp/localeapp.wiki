@@ -50,6 +50,8 @@ Your Account
 
 - [YAML File Creation](wiki/YAML-File-Creation)
 - [SSL Certificate Verification](wiki/SSL-Certificate-Verification)
+- [ISO Standard Languages & Regions](wiki/ISO-Standard-Languages-&-Regions)
+
 - [Command Line Reference](wiki/Command-Line-Reference)
 
 ---
