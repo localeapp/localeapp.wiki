@@ -1,11 +1,11 @@
 The Locale Gem has a number of functions available on the command line:
 
-Global Options
+Global Options:
 
 - `--help`
 - `--version`
 
-Commands
+Commands:
 
 - `add` sends the key and content to localeapp.com;
 - `daemon` runs a simple daemon which checks for new translations in the background;
