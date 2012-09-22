@@ -1,4 +1,4 @@
-Developers have access to all content and all locales. Adding a developer is done in the Locale web interface. First, view your projects by visiting [localeapp.com/projects](http://localeapp.com/projects), and choose your project.
+Developers have access to all content and all locales. They can also alter which locales each translator has access to. Adding a developer is done in the Locale web interface. First, view your projects by visiting [localeapp.com/projects](http://localeapp.com/projects), and choose your project.
 
 ![](https://s3.amazonaws.com/Locale-Documentation/how-tos/add-developers-to-projects/1.jpg)
 
