@@ -52,6 +52,7 @@ Your Account
 
 - [YAML File Creation](wiki/YAML-File-Creation)
 - [SSL Certificate Verification](wiki/SSL-Certificate-Verification)
+- [Command Line Reference](wiki/Command-Line-Reference)
 
 ---
 
