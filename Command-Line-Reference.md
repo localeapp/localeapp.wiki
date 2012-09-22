@@ -1,4 +1,19 @@
-The Locale Gem has a number of functions available on the command line.
+The Locale Gem has a number of functions available on the command line:
+
+Global Options
+
+- `--help`
+- `--version`
+
+Commands
+
+- `add` sends the key and content to localeapp.com;
+- `daemon` runs a simple daemon which checks for new translations in the background;
+- `help` shows a list of commands or help for one command;
+- `install` creates new configuration files and confirms key works;
+- `pull` pulls all translations from localeapp.com;
+- `push` pushes a translation file or directory to localeapp.com; and
+- `update` gets any changes since the last poll and updates the YAML files.
 
 # Create Translations
 
