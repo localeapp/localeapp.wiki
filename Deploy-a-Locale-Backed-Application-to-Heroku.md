@@ -40,3 +40,13 @@ config.reloading_environments << :production
 # send missing translations to Locale in production
 config.sending_environments << :production
 ```
+
+The last step is to have heroku pull the latest translations when it starts or restarts the dyno. At the end of ````config/initializers/localeapp.rb```` add:
+
+````ruby
+if Rails.env.production?
+  Localeapp::CLI::Pull.new.execute
+end
+````
+
+If you run in production somewhere else then you could set an environment variable using something like ````heroku config:set RUNNING_ON_HEROKU=1```` and test for that rather than ````Rails.env.production?````
