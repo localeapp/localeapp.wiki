@@ -50,3 +50,18 @@ end
 ````
 
 If you run in production somewhere else then you could set an environment variable using something like ````heroku config:set RUNNING_ON_HEROKU=1```` and test for that rather than ````Rails.env.production?````
+
+## Doing something after every translation updates
+
+Sometimes and depending on your application, you might need to perform some action right after the translations were updated. One example is if you have translations compiled in you JS assets and need those to be updated  (e.g. while using I18n.js to create single page apps). You can do this by putting the following code before you configure Localeapp in localeapp.rb:
+
+
+    module Localeapp
+	class Updater
+		alias_method :default_update, :update
+		def update(data)
+			default_update(data)
+			#your custom code goes here
+		end
+	end
+    end
