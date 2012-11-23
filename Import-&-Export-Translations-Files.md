@@ -8,11 +8,11 @@ To do it via the user interface, simply choose `Imports` from the dropdown menu 
 After selecting the button, you will be asked to select the YAML file from your machine. Once you have done that you can click `Import` and your translations will be added to your Locale project. Please note, you can also choose to import a .zip file containing multiple YAML files to save you importing each separately.
 
 ## via Command Line
-To do it via the command line simply navigate to the directory containing your rails project. You can then type:
+To import the YAML file into your project via the command line, you can type:
 
     localeapp push foo.yml
 
-to import the YAML file into your project. Again, you can push a .zip file to allow you to import more than one YAML file at once, e.g.:
+Similarly, you can push a .zip file to allow you to import more than one YAML file at once, e.g.:
 
     localeapp push bar.zip
 
