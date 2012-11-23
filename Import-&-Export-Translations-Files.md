@@ -1,4 +1,3 @@
-
 # Importing Existing Translations
 
 After creating a Locale project for your application. You can easily import any existing YAML translation files you may have.
@@ -18,5 +17,4 @@ to import the YAML file into your project. Again, you can push a .zip file to al
     localeapp push bar.zip
 
 # Exporting Translation Files
-Stay tuned - article in progress.
 Stay tuned - article in progress.
