@@ -98,7 +98,7 @@ And make sure that the application is running in the `staging` environment :
 
 Now if you've created a new application, push it to the staging branch:
 
-	$ git push heroku staging
+	$ git push staging master
 	
 If this was an existing staging application, just restart the dyno.
 
