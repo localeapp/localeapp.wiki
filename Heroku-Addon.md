@@ -150,6 +150,13 @@ The dashboard can be accessed via the CLI:
 
 or by visiting the [Heroku apps web interface](http://heroku.com/myapps) and selecting the application in question followed by "Localeapp" from the Add-ons menu.
 
+### Adding existing content
+
+If you have existing content in config/locales you can import this to Locale with
+
+    :::term
+    $ bundle exec localeapp push config/locales/*.yml
+
 ## Migrating between plans
 
 <div class="note" markdown="1">Application owners should carefully manage the migration timing to ensure proper application function during the migration process.</div>
