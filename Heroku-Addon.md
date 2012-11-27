@@ -89,29 +89,15 @@ This will check for new content every five seconds and add anything it finds to 
 
 The generated configuration also sets up reloading in every request or "live reloading" for a staging environment.
 
-We can set up this environment by creating a new staging application on Heroku. Skip this step if you already have a staging application.
+We can set up this environment by overriding the rails environment name with LOCALEAPP_ENV
 
-	$ heroku create --remote staging
-	
-**Note** : we do not want to add another `localeapp` addon to this application, we'll use the same one we're using in production and in development.
-
-Specify the `LOCALEAPP_API_KEY` for the staging application :
-
-    $ heroku config:add LOCALEAPP_API_KEY=<API_KEY> --remote staging
-
-And make sure that the application is running in the `staging` environment :
-
-	$ heroku config:add RACK_ENV=staging RAILS_ENV=staging --remote staging
-
-Now if you've created a new application, push it to the staging branch:
-
-	$ git push staging master
-	
-If this was an existing staging application, just restart the dyno.
+    $ heroku config:add LOCALEAPP_ENV=staging
 
 Translations are updated upon every request and also fully pulled every time the dyno restarts.
 
+### Production environment
 
+We recommend that you commit your yaml and push to production when your happy with it rather than have it pulled down automatically. You don't want production to get content for features still in development. For this reason the default configuration does nothing in production. See the Staging section just before this for how to override if you need to.
 
 ### Deploy changes
 
