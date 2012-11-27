@@ -61,7 +61,7 @@ Localeapp is best used in the development and staging environments. It is possib
 Ruby on Rails applications will need to add the following entry into their `Gemfile` specifying the Localeapp client library.
 
     :::ruby
-    gem 'localeapp'
+    gem 'localeapp', :github => 'Locale/localeapp'
 
 Update application dependencies with bundler.
 
