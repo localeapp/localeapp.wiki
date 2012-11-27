@@ -28,6 +28,13 @@ After installing Localeapp the application should be configured to fully integra
 
 ## Local setup
 
+### Ruby Version
+
+We recommend you use the latest version of ruby 1.9.3 as the default version on the Cedar stack has a very old version of Psych, the ruby YAML parser and defaults to using Syck which can produce invalid YAML. The easiest way to do this is to specify the ruby version in your Gemfile by adding:
+
+    ::: ruby
+    ruby '1.9.3'
+
 ### Environment setup
 
 After provisioning the add-on it’s necessary to locally replicate the config vars so your development environment can operate against the service.
