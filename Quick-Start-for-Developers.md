@@ -18,5 +18,5 @@ That's it! The installer creates the file `config/initializers/localeapp.rb`, wh
 Your Ruby on Rails application is now set up to synchronise translations with [localeapp.com](http://localeapp.com). Next, you might want to:
 
 - [Add translators to your project](Add-Translators-to-a-Project)
-- [Import existing content](Import-Existing-Translations)
+- [Import existing content](Import-&-Export-Translations-Files)
 - [Set Locale up on your staging server](Update-Translations-on-a-Staging-Server)
