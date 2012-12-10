@@ -88,7 +88,7 @@ All the basic set-up is now done. But we need a page on our site to add copy to!
 
 ![](https://s3.amazonaws.com/Locale-Documentation/tutorials/copywriting-with-locale/15.jpg)
 
-When the files have been create, open a new terminal tab and start the Rails server with:
+When the files have been created, open a new terminal tab and start the Rails server with:
 
     rails server
 
