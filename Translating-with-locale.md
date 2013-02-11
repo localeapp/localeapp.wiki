@@ -1,4 +1,3 @@
-
 #Translating with Locale
 
 ---
@@ -32,7 +31,7 @@ Also, if you know the path to a namespace that you want to view, use fullstops (
 
 ##Basic Concept
 
-All of the keys associated with your project will be displayed in the user interface. These will be the keys that are present in your YAML file that you either imported or was automatically created with locale.
+All of the keys associated with your project will be displayed in the user interface. These will be the keys that are present in your YAML file that you either imported or was automatically created with locale. You can then translate any key in any language that you choose.
 
 
 ##Process
