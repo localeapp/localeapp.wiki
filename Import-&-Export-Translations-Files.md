@@ -17,4 +17,6 @@ Similarly, you can push a .zip file to allow you to import more than one YAML fi
     localeapp push bar.zip
 
 # Exporting Translation Files
-Stay tuned - article in progress.
+To export the translation file that represents your project, simply select the dropdown menu at the top (defaulted to Dashboard) and click the Download (Zip) link.
+
+This will download all the locales .yml files that are in your project as a zip file.
