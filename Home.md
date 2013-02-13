@@ -29,7 +29,7 @@ Translations
 
 - [Export Translations to Multiple Files](wiki/Export-Translations-to-Multiple-Files)
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
-- [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files) *(in progress)*
+- [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files)
 - [Search Translations by Key Name](wiki/Search-Translations-by-Key-Name)
 - [Edit Translations in Third-Party Gems](wiki/Edit-Translations-in-Third-Party-Gems) *(in progress)*
 - [Change Ruby on Rails' Default Translations](wiki/Change-Ruby-on-Rails'-Default-Translations)
