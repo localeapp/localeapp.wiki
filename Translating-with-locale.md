@@ -13,11 +13,16 @@ The Locale interface has been created to make translating your keys as easy as p
 The hierarchical layout of the keys within your app make it extremely easy to search for, and find the key you want to translate. The left bar displays all of the keys within the current namespace (this defaults to the root namespace which contains all namespaces and keys). The current namespace can be changed by selecting one from the list or searching for one in the search bar at the top of the left hand bar.
 There are two different icons that are used when displaying a key or namespace. A folder icon represents a namespace and can be *opened* to view the keys or namepsaces within it. And a file icon represents a key.
 
+![](https://s3.amazonaws.com/Locale-Documentation/tutorials/translating-with-locale/HLayout0400p.jpg)
+![](https://s3.amazonaws.com/Locale-Documentation/tutorials/translating-with-locale/HLayout1400p.jpg)
+
 ###Complete/Incomplete
 
 Translations that are complete will be labelled with a green tick on the far right hand side of the field. Similarly, translations that are incomplete will be labelled with an orange exclamation mark. An incomplete key is automatically set to complete if you enter a value into the field and click 'Update'.
 You can mark a key as incomplete by clicking the complete label and selecting 'Mark as incomplete'. You may want to do this to mark a translation that has already been completed to be changed/updated.
 When viewing your available locales, you will see the total number of incomplete keys for that locale as a number next to the bar. The bar represents the percentage of keys that are complete in a given locale.
+
+![](https://s3.amazonaws.com/Locale-Documentation/tutorials/translating-with-locale/CompleteIncomplete0400p.jpg)
 
 ###Search for Keys
 
@@ -27,7 +32,6 @@ You can search for a key by typing the name into the search bar at the top of th
 
 If you can, only use one word. Using multiple words with spaces will very rarely return you a useful result.
 Also, if you know the path to a namespace that you want to view, use fullstops ('.') as separators as this is the correct syntax and will give you the best results. Searching using pathnames with spaces as separators will not return you the results you are after.
-
 
 ##Basic Concept
 
