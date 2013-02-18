@@ -33,7 +33,7 @@ You can search for a key by typing the name into the search bar at the top of th
 If you can, only use one word. Using multiple words with spaces will very rarely return you a useful result.
 Also, if you know the path to a namespace that you want to view, use fullstops ('.') as separators as this is the correct syntax and will give you the best results. Searching using pathnames with spaces as separators will not return you the results you are after.
 
-![](https://s3.amazonaws.com/Locale-Documentation/tutorials/translating-with-locale/CompleteIncomplete0400p.jpg)
+![](https://s3.amazonaws.com/Locale-Documentation/tutorials/translating-with-locale/NewSearch0400p.jpg)
 
 ##Basic Concept
 
