@@ -7,7 +7,7 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 # Tutorials
 
 - [Copywriting With Locale](wiki/Copywriting-With-Locale)
-- [Translating With Locale](wiki/Translating-With-Locale) *(in progress)*
+- [Translating With Locale](wiki/Translating-With-Locale)
 
 # How-To Guides
 
