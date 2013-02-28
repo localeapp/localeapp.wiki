@@ -59,11 +59,11 @@ Sometimes and depending on your application, you might need to perform some acti
 
 
     module Localeapp
-	class Updater
-		alias_method :default_update, :update
-		def update(data)
-			default_update(data)
-			#your custom code goes here
-		end
-	end
+      class Updater
+        alias_method :default_update, :update
+        def update(data)
+          default_update(data)
+          #your custom code goes here
+        end
+      end
     end
