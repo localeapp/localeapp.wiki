@@ -11,7 +11,7 @@ Create a new project on [localeapp.com](http://localeapp.com), and you'll be pre
 
     bundle exec localeapp install <YOUR_API_KEY>
 
-That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [configuration options](Configuring-the-Locale-Ruby-Gem). You can also install the gem with [Ruby on Rails 2 and pure Ruby applications](Installing-the-Locale-Ruby-Gem).
+That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [configuration options](Configure-the-Locale-Ruby-Gem). You can also install the gem with [Ruby on Rails 2 and pure Ruby applications](Installing-the-Locale-Ruby-Gem).
 
 # Next Steps
 
