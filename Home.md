@@ -44,7 +44,7 @@ Deployment
 Your Account
 
 - [Change Personal Details](wiki/Change-Personal-Details)
-- [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub) *(in progress)*
+- [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub)
 - [Change Users' Photos](wiki/Change-Users'-Photos) *(in progress)*
 
 # Technical Notes
