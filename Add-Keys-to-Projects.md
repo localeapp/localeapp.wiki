@@ -31,7 +31,7 @@ You can create a single key and add it to your project by typing
 
          localeapp add key.name locale:'value'
 
-Simply replace key.name with the full path that you wish the key to have. You can specify the value for multiple locales within this command. For example, if you had an English and a French locale. You could type:-
+Simply replace key.name with the full path that you wish the key to have. You can specify the value in multiple locales within this command. For example, if you had an English and a French locale. You could type:-
 
         localeapp add key.name en:'english translation' fr:'french translation'
 
