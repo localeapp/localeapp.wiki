@@ -22,10 +22,10 @@ You will then be shown the key you have just created.
 ![](https://s3.amazonaws.com/Locale-Documentation/how-tos/add-keys-to-projects/AddKeys-ShowingNewKey400p.jpg)
 		
 ##Using the command line
-There are a couple of commands which you can use to add keys to your project.
+You can use the command line to:-
 
-* Creating a single key
-* Importing a YAML file containing multiple keys
+* Create a single key
+* Import a YAML file containing multiple keys
 
 You can create a single key and add it to your project by typing
 
