@@ -12,9 +12,9 @@ To import the YAML file into your project via the command line, you can type:
 
     localeapp push foo.yml
 
-Similarly, you can push a .zip file to allow you to import more than one YAML file at once, e.g.:
+Similarly, you can push a whole directory of YAML files, allowing you to import more than one file at once, e.g.:
 
-    localeapp push bar.zip
+    localeapp push config/locales/
 
 # Exporting Translation Files
 To export the translation files that comprise your project, simply select the dropdown menu at the top (defaulted to Dashboard) and click the Download (Zip) link.
