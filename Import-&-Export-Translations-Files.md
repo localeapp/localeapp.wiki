@@ -8,11 +8,11 @@ To do it via the user interface, simply choose `Imports` from the dropdown menu 
 After selecting the button, you will be asked to select the YAML file from your machine. Once you have done that you can click `Import` and your translations will be added to your Locale project.
 
 ## via Command Line
-To import the YAML file into your project via the command line, you can type:
+To import the local YAML file into your localeapp project via the command line, you can type:
 
     localeapp push foo.yml
 
-Similarly, you can push a whole directory of YAML files, allowing you to import more than one file at once, e.g.:
+Similarly, you can push a whole directory of local YAML files, allowing you to import more than one file at once, e.g.:
 
     localeapp push config/locales/
 
