@@ -53,6 +53,8 @@ end
 
 If you run in production somewhere else then you could set an environment variable using something like ````heroku config:set RUNNING_ON_HEROKU=1```` and test for that rather than ````Rails.env.production?````
 
+Please note that the `localeapp daemon` will not work on Heroku since all processes run on distinct virtual machines.
+
 ## Doing something after updating translations
 
 Sometimes and depending on your application, you might need to perform some action right after the translations were updated. One example is if you have translations compiled in you JS assets and need those to be updated  (e.g. while using I18n.js to create single page apps). You can do this by putting the following code before you configure Localeapp in localeapp.rb:
