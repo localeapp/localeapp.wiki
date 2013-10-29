@@ -30,7 +30,7 @@ If you *absolutely* must add a pluralization key that isn't defined for your loc
 __Example__: adding a "zero" pluralization for the "views.kittens.pagination" translation in French :
 
 
-	$ bundle exec localeapp add views.kittens.pagination.zero fr:"Il n'y a pas de châtons"
+	$ bundle exec localeapp add views.kittens.pagination.zero fr:"Il n'y a pas de chatons"
 
 
 ## Do's & Don'ts
@@ -42,20 +42,20 @@ __Example__: adding a "zero" pluralization for the "views.kittens.pagination" tr
   Take the case of this French pluralization :
 
 		I18n.t(:kittens, count: 1, locale: :fr)
-		=> "1 châton"
+		=> "1 chaton"
 
 		I18n.t(:kittens, count: 2, locale: :fr)
-		=> "2 châtons"
+		=> "2 chatons"
 
   Everything behaves as we'd expect, however, if `:count` is 0, the result should be
 
 		I18n.t(:kittens, count: 0, locale: :fr)
-		=> "0 châton"
+		=> "0 chaton"
 
   This is because French uses the singular (`one`) form for 0. Had we not included `%{count}` in our translation and just hardcoded `1`, the result would have incorrectly been :
 
 		I18n.t(:kittens, count: 0, locale: :fr)
-		=> "1 châton"
+		=> "1 chaton"
 
 
 - *__DON'T__ use the `zero` key to display a "no results" message.*
