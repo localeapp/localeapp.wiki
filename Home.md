@@ -3,6 +3,7 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 - [Locale Overview](wiki/Locale-Overview)
 - [Quick Start for Developers](wiki/Quick-Start-for-Developers)
 - [Quick Start for Writers](wiki/Quick-Start-for-Writers) *(in progress)*
+- [Troubleshooting](wiki/Troubleshooting) *(in progress)*
 
 # Tutorials
 
