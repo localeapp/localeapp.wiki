@@ -9,7 +9,7 @@ Or, to set it for one command only (e.g. inside a script or a superserver):
 
     $ LANG=en_US.UTF-8 localeapp pull
 
-#### 2. Timestamp too old error
+#### 2. Error: Timestamp too old
 **TL;DR**: run `localeapp pull` and/or disable automatic polling in production
 
 Update actions retrieve new translations based on the last retrieve date (defined by the timestamp). This operation is quite heavy on our servers because it calculates a diff on the whole set of translations every time it happens. That's why we now reject those requests for periods longer than 6 months.
