@@ -1,4 +1,4 @@
-In the development environment, the Locale Gem [defaults to](Configure-the-Locale-Ruby-Gem) refreshing translations on every request. If you have a staging server set up it's, useful to have it displaying the latest translations so your writers can see how their copy is looking. However, in staging and production you obviously wouldn't want to refresh them on every request.
+In the development environment, the Locale Gem [defaults to](Configure-the-Locale-Ruby-Gem) refreshing translations on every request. If you have a staging server set up it's useful to have it displaying the latest translations so your writers can see how their copy is looking. However, in staging and production you obviously wouldn't want to refresh them on every request.
 
 The solution is running the Locale Gem in *daemon mode*, and having it fetch new translations in the background every so often.
 
