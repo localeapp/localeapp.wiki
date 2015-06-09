@@ -1,5 +1,3 @@
-**Localeapp is now available as a** [private beta heroku addon](https://addons.heroku.com/localeapp)
-
 The `localeapp` gem only works on Heroku's `cedar` stack (or more recent).
 
 Depending on your app's needs, there are 2 main strategies :
