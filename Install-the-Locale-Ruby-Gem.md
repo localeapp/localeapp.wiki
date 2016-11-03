@@ -7,11 +7,11 @@ Add the Locale Gem to your `Gemfile` and install it:
     echo "gem 'localeapp'" >> Gemfile
     bundle install
 
-Create a new project on [localeapp.com](http://localeapp.com), and you'll be presented with an [API Key](localeapp/wiki/Find-Your-API-Keys) for the project. Connect your application to Locale by running:
+Create a new project on [localeapp.com](http://localeapp.com), and you'll be presented with an [[API Key|Find-Your-API-Keys]] for the project. Connect your application to Locale by running:
 
     bundle exec localeapp install <YOUR_API_KEY>
 
-That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [configuration options](localeapp/wiki/Configuring-the-Locale-Ruby-Gem).
+That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [[configuration options|Configure-the-Locale-Ruby-Gem]].
 
 # Ruby on Rails 2.3
 
@@ -24,11 +24,11 @@ Then install it:
 
     rake gems:install
 
-Create a new project on [localeapp.com](http://localeapp.com), and you'll be presented with an [API Key](localeapp/wiki/Find-Your-API-Keys) for the project. Connect your application to Locale by running:
+Create a new project on [localeapp.com](http://localeapp.com), and you'll be presented with an [[API Key|Find-Your-API-Keys]] for the project. Connect your application to Locale by running:
 
     localeapp install <YOUR_API_KEY>
 
-That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [configuration options](localeapp/wiki/Configuring-the-Locale-Ruby-Gem).
+That's it! The installer creates the file `config/initializers/localeapp.rb`, which holds your API Key and any [[configuration options|Configure-the-Locale-Ruby-Gem]].
 
 # Standalone Ruby Projects
 
@@ -36,7 +36,7 @@ Install the gem on your system:
 
     gem install localeapp
 
-Create a new project on [localeapp.com](http://localeapp.com), and you'll be presented with an [API Key](localeapp/wiki/Find-Your-API-Keys) for the project. Then run:
+Create a new project on [localeapp.com](http://localeapp.com), and you'll be presented with an [[API Key|Find-Your-API-Keys]] for the project. Then run:
 
     localeapp install --standalone <YOUR_API_KEY>
     
@@ -50,7 +50,7 @@ First, make sure that the Locale Gem is installed on your system:
 
     gem install localeapp
 
-Then, create a new public project on [localeapp.com](http://localeapp.com), and you'll be presented with an [API Key](localeapp/wiki/Find-Your-API-Keys) for the project. Now run:
+Then, create a new public project on [localeapp.com](http://localeapp.com), and you'll be presented with an [[API Key|Find-Your-API-Keys]] for the project. Now run:
 
     localeapp install --github <YOUR_API_KEY>
 
