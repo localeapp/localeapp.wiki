@@ -2,7 +2,7 @@ Different languages vary in the way they display plural forms. Most western lang
 
 To use pluralization in your rails app, an excellent place to start is by reading the [Rails Guide on Pluralization](http://guides.rubyonrails.org/i18n.html#pluralization).
 
-Locale gets its plural rule definitions from the [Unicode Common Locale Data Repository (CLDR)](http://unicode.org/repos/cldr-tmp/trunk/diff/supplemental/language_plural_rules.html).
+Locale gets its plural rule definitions from the [Unicode Common Locale Data Repository (CLDR)](http://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html).
 
 ## Creating a pluralized translation
 
