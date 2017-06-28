@@ -44,7 +44,7 @@ config.sending_environments << :production
 The last step is to have heroku pull the latest translations when it starts or restarts the dyno. At the end of ````config/initializers/localeapp.rb```` add:
 
 ````ruby
-if defined? Rail
+if defined? Rails
   if Rails.env.production?
     Localeapp::CLI::Pull.new.execute
   end
