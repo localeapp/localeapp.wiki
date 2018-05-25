@@ -9,7 +9,7 @@ Sending environments
 
 By default, your Ruby on Rails application will only send newly
 created translation keys when running in the development environment.
-When a page is refreshed locally, any unpopulated keys are sent to the
+When a page is fetched locally, any unpopulated keys are sent to the
 app's corresponding [localeapp.com](http://localeapp.com/) project. If
 this doesn't fit your needs, you can turn key sending off completely:
 
