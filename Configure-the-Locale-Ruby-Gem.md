@@ -3,7 +3,9 @@ file `config/initializers/localeapp.rb` is created. By default, it
 just stores the application's Locale API Key, but other options can be
 specified here too.
 
-# Sending Environments
+
+Sending Environments
+--------------------
 
 By default, your Ruby on Rails application will only send newly
 created translation keys when running in the development environment.
@@ -19,7 +21,9 @@ send missing keys from another environment, just add it to the array:
     # Send missing keys in test and chimpanzee environments
     config.sending_environments = [:test, :chimpanzee]
 
-# Polling Environments
+
+Polling Environments
+--------------------
 
 Rails' development environment also polls for translations from
 [localeapp.com](https://api.localeapp.com/) by default on every
@@ -36,7 +40,9 @@ servers](Update-Translations-on-a-Staging-Server) already built in.
     config.polling_environments = [:staging] # Not recommended
     config.polling_environments = [:production] # Definite no-no!
 
-# Proxy Servers
+
+Proxy Servers
+-------------
 
 If you need the Locale Gem to go through a proxy server to communicate
 with [localeapp.com](http://localeapp.com/), simply add your server and
@@ -44,7 +50,9 @@ port:
 
     config.proxy = "http://my.proxy.com:8888"
 
-# SSL Certificate Validation
+
+SSL Certificate Validation
+--------------------------
 
 Certificate validation is turned off in the Locale Gem by default.
 This is because Ruby doesn't know how to read the certificates
