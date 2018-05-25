@@ -1,10 +1,10 @@
 When the Locale Ruby Gem is installed in a Ruby on Rails project, the
 file `config/initializers/localeapp.rb` is created. By default, it
-just stores the application's Locale API Key, but other options can be
+just stores the application's Locale API key, but other options can be
 specified here too.
 
 
-Sending Environments
+Sending environments
 --------------------
 
 By default, your Ruby on Rails application will only send newly
@@ -22,7 +22,7 @@ send missing keys from another environment, just add it to the array:
     config.sending_environments = [:test, :chimpanzee]
 
 
-Polling Environments
+Polling environments
 --------------------
 
 Rails' development environment also polls for translations from
@@ -41,7 +41,7 @@ servers](Update-Translations-on-a-Staging-Server) already built in.
     config.polling_environments = [:production] # Definite no-no!
 
 
-Proxy Servers
+Proxy servers
 -------------
 
 If you need the Locale Gem to go through a proxy server to communicate
@@ -51,7 +51,7 @@ port:
     config.proxy = "http://my.proxy.com:8888"
 
 
-SSL Certificate Validation
+SSL certificate validation
 --------------------------
 
 Certificate validation is turned off in the Locale Gem by default.
