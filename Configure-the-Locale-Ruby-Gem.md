@@ -12,7 +12,10 @@ If you have a custom name for your development environment, or want to send miss
 
 # Polling Environments
 
-Rails' development environment also polls for translations from [localeapp.com](http://localeapp.com) by default on every request. If you don't want this, simply add the following config key and assign it an empty array.
+Rails' development environment also polls for translations from
+[localeapp.com](https://api.localeapp.com/) by default on every
+request. If you don't want this, simply add the following config key
+and assign it an empty array.
 
     config.polling_environments = []
 
