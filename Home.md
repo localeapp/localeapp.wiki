@@ -2,7 +2,6 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 
 - [Locale Overview](wiki/Locale-Overview)
 - [Quick Start for Developers](wiki/Quick-Start-for-Developers)
-- [Quick Start for Writers](wiki/Quick-Start-for-Writers) *(in progress)*
 - [Troubleshooting](wiki/Troubleshooting) *(in progress)*
 
 # Tutorials
@@ -32,7 +31,6 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 - [Create Pluralised Translations](wiki/Create-Pluralised-Translations)
 - [Import & Export Translations Files](wiki/Import-&-Export-Translations-Files)
 - [Search Translations by Key Name](wiki/Search-Translations-by-Key-Name)
-- [Edit Translations in Third-Party Gems](wiki/Edit-Translations-in-Third-Party-Gems) *(in progress)*
 - [Change Ruby on Rails' Default Translations](wiki/Change-Ruby-on-Rails'-Default-Translations)
 
 - [Send Missing Translations All At Once](wiki/Send-Missing-Translations-All-At-Once)
@@ -46,13 +44,11 @@ Welcome to the Locale documentation wiki. If you have a specific problem, see if
 
 - [Change Personal Details](wiki/Change-Personal-Details)
 - [Link a Locale Account With GitHub](wiki/Link-a-Locale-Account-With-GitHub)
-- [Change Users' Photos](wiki/Change-Users'-Photos) *(in progress)*
 
 # Technical Notes
 
 - [YAML File Creation](wiki/YAML-File-Creation)
 - [SSL Certificate Verification](wiki/SSL-Certificate-Verification)
-- [ISO Standard Languages & Regions](wiki/ISO-Standard-Languages-&-Regions) *(in progress)*
 
 - [Command Line Reference](wiki/Command-Line-Reference)
 
